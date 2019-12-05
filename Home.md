@@ -148,24 +148,26 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |REDIRECT Binding|REDIRECTバインディング|
 |POST Binding|POSTバインディング|
 |Anonymous アクセス|匿名アクセス|
-|Execution|Execution|
+|Execution|エグゼキューション|
 |Representation|Representation|
 
 - 訳し方の見直し
 
-|変更前|変更後|
-|:--|:--|
-|要求|リクエスト|
-|応答|レスポンス|
-|プレゼンター|？？|
-|Eメール|メール|
-|月の日|日|
+|原文|変更前|変更後|
+|:--:--|:--|
+|request|要求|リクエスト|
+|response|応答|レスポンス|
+|presenter|プレゼンター|？？|
+|email|メール|Eメール|
+|app|アプリ|アプリケーション|
+|the day of month|月の日|日|
 
 - 大文字・小文字の区別（原文の見直しも）
 
 |変更前|変更後|
 |:--|:--|
 |keycloak|Keyclaok|
+|Openshift|OpenShift|
 
 - 半角スペースの除去（英語と日本語の間、句点の後の半角スペースなどにある）
 
