@@ -278,7 +278,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |JWK 形式のアイデンティティ プロバイダーの鍵が格納されている URL を設定します。詳細は JWK の仕様を参照してください。外部の Keycloak アイデンティティ プロバイダーを使用する場合は、ブローカーの Keycloak が 「http://broker-keycloak:8180」 で実行されておりレルムが 「test」 と仮定すると、「http://broker-keycloak:8180/auth/realms/test/protocol/openid-connect/certs」 のような URL を使用することができます。|JWK形式のアイデンティティー・プロバイダーの鍵が公開されているURLを設定します。詳細はJWKの仕様を参照してください。外部のKeycloakアイデンティティー・プロバイダーを使用する場合は、ブローカーのKeycloakが「http://broker-keycloak:8180」で実行されており、レルムが 「test」と仮定すると、「http://broker-keycloak:8180/auth/realms/test/protocol/openid-connect/certs」のようなURLを使用することができます。||
 |パスワードのリセットを行ってください。|パスワードをリセットしてください。|より簡単な表現にする意図|
 |することができます。|できます。|より簡単な表現にする意図|
-
+|SAML プロトコルメッセージに含める必要がありますか? |SAML プロトコルメッセージに含める必要があるかどうかを設定します。||
 
 - 誤訳
 
