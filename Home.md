@@ -152,11 +152,11 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |POST Binding|POSTバインディング|
 |Anonymous アクセス|匿名アクセス|
 |Execution|エグゼキューション|
-|Representation|Representation|
+|Representation|リプレゼンテーション|
 |client|クライアント|
 |Consensus|コンセンサス|
 |consent|同意|
-|generic|generic|
+|generic|ジェネリック|
 
 - 訳し方の見直し
 
