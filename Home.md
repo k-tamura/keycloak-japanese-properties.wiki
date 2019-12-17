@@ -144,29 +144,27 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 - できるだけ英語を使用しないようにする
 
-|変更前|変更後|
-|:--|:--|
-|Authenticator|オーセンティケーター|
-|Federated Identity|連携されたアイデンティティー|
-|Federated Identities|連携されたアイデンティティー|
-|bearer|ベアラー|
-|bearer-only|ベアラーオンリー|
-|Bind DN|バインドDN|
-|Required アクション|必須アクション|
-|Standard Flow|スタンダード・フロー|
-|Implicit Flow|インプリシット・フロー|
-|Sector Identifier URI|Sector Identifier URI|
-|pairwise subject identifier|pairwise subject identifier|
-|Dynamic Client Registration|動的クライアント登録|
-|REDIRECT Binding|REDIRECTバインディング|
-|POST Binding|POSTバインディング|
-|Anonymous アクセス|匿名アクセス|
-|Execution|エグゼキューション|
-|Representation|リプレゼンテーション|
-|client|クライアント|
-|Consensus|コンセンサス|
-|consent|同意|
-|generic|ジェネリック|
+|変更前|変更後|備考|
+|:--|:--|:--|
+|Authenticator|オーセンティケーター||
+|Federated Identity|連携されたアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず|
+|Federated Identities|連携されたアイデンティティー|〃|
+|bearer|ベアラー||
+|bearer-only|ベアラーオンリー||
+|Bind DN|バインドDN||
+|Required アクション|必須アクション||
+|Standard Flow|スタンダード・フロー||
+|Implicit Flow|インプリシット・フロー||
+|Sector Identifier URI|Sector Identifier URI|適切な日本語はない？|
+|pairwise subject identifier|pairwise subject identifier|適切な日本語はない？|
+|Dynamic Client Registration|動的クライアント登録||
+|REDIRECT Binding|REDIRECTバインディング||
+|POST Binding|POSTバインディング||
+|Anonymous アクセス|匿名アクセス||
+|Execution|エグゼキューション||
+|Representation|リプレゼンテーション||
+|client|クライアント||
+|consent|同意||
 
 - 訳し方の見直し
 
