@@ -165,6 +165,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |Representation|リプレゼンテーション||
 |client|クライアント||
 |consent|同意||
+|URL Name|URL名||
 
 - 訳し方の見直し
 
