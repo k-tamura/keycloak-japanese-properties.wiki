@@ -153,7 +153,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |bearer-only|ベアラーオンリー||
 |Bind DN|バインドDN||
 |Required アクション|必須アクション||
-|Standard Flow|スタンダード・フロー||
+|Standard Flow|標準フロー||
 |Implicit Flow|インプリシット・フロー||
 |Sector Identifier URI|Sector Identifier URI|適切な日本語はない？|
 |pairwise subject identifier|pairwise subject identifier|適切な日本語はない？|
