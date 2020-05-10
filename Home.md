@@ -312,7 +312,3 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |:--|:--|:--|
 |アクセス権を許可してよろしいでしょうか？|次のアクセス権限を付与しますか？|OAuthの同意画面でのメッセージ。同意するスコープが列挙されるので「これらの」があった方がいいかと。|
 |クライントテンプレート|クライアント・スコープ|Version 3系→4系 とクライアントスコープ の仕様が確か大きく変わって、でも訳が昔のままになってたはず|
-
-
-- `identity-provider-redirector`: これ使われてる？
-- `Communicates to an authenticator an acceptable attachment pattern.`: 原文がおかしい
