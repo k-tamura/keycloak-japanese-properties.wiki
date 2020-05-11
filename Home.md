@@ -182,8 +182,8 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 |対応|変更前|変更後|
 |:--|:--|:--|
-||keycloak|Keyclaok|
-||User Info|Userinfo|
+|○|keycloak|Keyclaok|
+|○|User Info|Userinfo|
 
 - 用語の使い分け
 
