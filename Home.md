@@ -161,9 +161,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 ||POST Binding|POSTバインディング||
 ||Anonymous アクセス|匿名アクセス||
 ||Execution|エグゼキューション||
-||Representation|リプレゼンテーション||
-||client|クライアント||
-||consent|同意||
+||Representation|表現|この単語を含むプロパティー自体がなくなっているっぽいので修正不要|
 ||URL Name|URL名||
 
 - 訳し方の見直し
