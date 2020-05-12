@@ -160,7 +160,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 ||REDIRECT Binding|REDIRECTバインディング||
 ||POST Binding|POSTバインディング||
 ||Anonymous アクセス|匿名アクセス||
-||Execution|エグゼキューション|Keyclaok|
+||Execution|エグゼキューション|日本語ドキュメントでは「エグゼキューション」と訳したが。|
 ||Representation|表現|この単語を含むプロパティー自体がなくなっているっぽいので修正不要|
 ||URL Name|URL名||
 
