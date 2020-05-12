@@ -146,16 +146,16 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 |対応|変更前|変更後|備考|
 |:--|:--|:--|:--|
-||Authenticator|オーセンティケーター||
-||Federated Identity|連携済みアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず。連携済みIDくらいの方がいい？|
-||Federated Identities|連携済みアイデンティティー|〃|
+|○|Authenticator|オーセンティケーター||
+|○|Federated Identity|連携済みアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず。連携済みIDくらいの方がいい？|
+|○|Federated Identities|連携済みアイデンティティー|〃|
 ||bearer|ベアラー||
 ||bearer-only|ベアラーのみ||
 ||Required アクション|必須アクション||
 ||Standard Flow|標準フロー||
 ||Implicit Flow|インプリシット・フロー||
-||Sector Identifier URI|Sector Identifier URI|適切な日本語はない？|
-||pairwise subject identifier|pairwise subject identifier|適切な日本語はない？|
+||Sector Identifier URI|セクター識別子URI|適切な日本語はない？|
+||pairwise subject identifier|ペアワイズ対象識別子|適切な日本語はない？|
 ||Dynamic Client Registration|動的クライアント登録||
 ||REDIRECT Binding|REDIRECTバインディング||
 ||POST Binding|POSTバインディング||
