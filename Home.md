@@ -150,7 +150,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |○|Federated Identity|連携済みアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず。連携済みIDくらいの方がいい？|
 |○|Federated Identities|連携済みアイデンティティー|〃|
 ||bearer|ベアラー||
-||bearer-only|ベアラーのみ||
+||bearer-only|bearer-only|セレクトボックスの値の一つなので|
 ||Required アクション|必須アクション||
 ||Standard Flow|標準フロー||
 ||Implicit Flow|インプリシット・フロー||
