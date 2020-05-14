@@ -151,7 +151,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |○|Federated Identities|連携済みアイデンティティー|〃|
 ||bearer|ベアラー||
 ||bearer-only|bearer-only|セレクトボックスの値の一つなので|
-||Required アクション|必須アクション||
+|○|Required アクション|必須アクション||
 ||Standard Flow|標準フロー||
 ||Implicit Flow|インプリシット・フロー||
 ||Sector Identifier URI|セクター識別子URI|適切な日本語はない？|
