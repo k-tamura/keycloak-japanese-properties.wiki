@@ -157,12 +157,12 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |○|Sector Identifier URI|セクター識別子URI|適切な日本語はない？|
 |○|pairwise subject identifier|ペアワイズ対象識別子|適切な日本語はない？|
 |○|Dynamic Client Registration|動的クライアント登録||
-||REDIRECT Binding|REDIRECTバインディング||
-||POST Binding|POSTバインディング||
+|○|REDIRECT Binding|REDIRECTバインディング||
+|○|POST Binding|POSTバインディング||
 |○|Anonymous アクセス|匿名アクセス||
 |○|Execution|エグゼキューション|日本語ドキュメントでは「エグゼキューション」と訳したが。|
 ||Representation|表現|この単語を含むプロパティー自体がなくなっているっぽいので修正不要|
-||URL Name|URL名||
+|○|URL Name|URL名||
 
 - 訳し方の見直し（日本語ドキュメントとの不一致など）
 
@@ -236,7 +236,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 |対応|原文|変更前|変更後|備考|
 |:--|:--|:--|:--|:--|
-||'access_type'|「access_type」|「access_type」|シングクォーテーションの訳は現状通り「」|
+|○|'access_type'|「access_type」|「access_type」|シングクォーテーションの訳は現状通り「」|
 |○|()|()|（）|半角を全角にする|
 
 - 意訳（意味が分かりやすいように、読みやすいように改善）
