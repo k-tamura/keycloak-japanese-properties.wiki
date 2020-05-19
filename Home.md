@@ -149,18 +149,18 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |○|Authenticator|オーセンティケーター||
 |○|Federated Identity|連携済みアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず。連携済みIDくらいの方がいい？|
 |○|Federated Identities|連携済みアイデンティティー|〃|
-||bearer|ベアラー||
+|○|bearer|ベアラー||
 ||bearer-only|bearer-only|セレクトボックスの値の一つなので修正しない|
 |○|Required アクション|必須アクション||
-||Standard Flow|標準フロー||
-||Implicit Flow|インプリシット・フロー||
-||Sector Identifier URI|セクター識別子URI|適切な日本語はない？|
-||pairwise subject identifier|ペアワイズ対象識別子|適切な日本語はない？|
-||Dynamic Client Registration|動的クライアント登録||
+|○|Standard Flow|標準フロー||
+|○|Implicit Flow|インプリシット・フロー||
+|○|Sector Identifier URI|セクター識別子URI|適切な日本語はない？|
+|○|pairwise subject identifier|ペアワイズ対象識別子|適切な日本語はない？|
+|○|Dynamic Client Registration|動的クライアント登録||
 ||REDIRECT Binding|REDIRECTバインディング||
 ||POST Binding|POSTバインディング||
-||Anonymous アクセス|匿名アクセス||
-||Execution|エグゼキューション|日本語ドキュメントでは「エグゼキューション」と訳したが。|
+|○|Anonymous アクセス|匿名アクセス||
+|○|Execution|エグゼキューション|日本語ドキュメントでは「エグゼキューション」と訳したが。|
 ||Representation|表現|この単語を含むプロパティー自体がなくなっているっぽいので修正不要|
 ||URL Name|URL名||
 
