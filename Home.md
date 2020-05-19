@@ -168,6 +168,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 |対応|原文|変更前|変更後|備考|
 |:--|:--|:--|:--|:--|
+||Permission|アクセス権|パーミッション|日本語ドキュメントではパーミッションに統一した。Permissionはパーミッション、Access PrivilegeやAccess Rightがアクセス権|
 ||request|要求|リクエスト||
 ||response|応答|レスポンス||
 ||email|メール|Eメール||
@@ -182,12 +183,6 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |:--|:--|:--|
 |○|keycloak|Keyclaok|
 |○|User Info|UserInfo|
-
-- 用語の使い分け
-
-|対応|原文|変更前|変更後|理由|
-|:--|:--|:--|:--|:--|
-||Permission|アクセス権|パーミッション|Permissionはパーミッション、Access PrivilegeやAccess Rightがアクセス権|
 
 - 訳の統一（複数ファイルにある同じプロパティの表記揺れ）
 
