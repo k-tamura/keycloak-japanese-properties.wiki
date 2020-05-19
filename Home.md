@@ -150,7 +150,7 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 |○|Federated Identity|連携済みアイデンティティー|英語だと用語っぽく見えるが、SNSなどと連携したユーザーの情報を表すタブに使ってたはず。連携済みIDくらいの方がいい？|
 |○|Federated Identities|連携済みアイデンティティー|〃|
 ||bearer|ベアラー||
-||bearer-only|bearer-only|セレクトボックスの値の一つなので|
+||bearer-only|bearer-only|セレクトボックスの値の一つなので修正しない|
 |○|Required アクション|必須アクション||
 ||Standard Flow|標準フロー||
 ||Implicit Flow|インプリシット・フロー||
@@ -168,14 +168,14 @@ Keycloakを日本語化するプロパティー・ファイルをアップグレ
 
 |対応|原文|変更前|変更後|備考|
 |:--|:--|:--|:--|:--|
-||Permission|アクセス権|パーミッション|日本語ドキュメントではパーミッションに統一した。Permissionはパーミッション、Access PrivilegeやAccess Rightがアクセス権|
+|○|Permission|アクセス権|パーミッション|日本語ドキュメントではパーミッションに統一した。Permissionはパーミッション、Access PrivilegeやAccess Rightがアクセス権|
 ||request|要求|リクエスト||
 ||response|応答|レスポンス||
 ||email|メール|Eメール||
 ||app|アプリ|アプリケーション|「app」は「アプリ」でいいか。|
 ||key|キー|鍵|署名キー→署名鍵とか。状況によるが。|
 ||connection pool|接続プール|コネクションプール|接続プールのままにする？|
-||decision strategy|判定戦略|決定戦略|日本語ドキュメントを修正する？|
+|○|decision strategy|判定戦略|決定戦略|日本語ドキュメントを修正する？|
 
 - 用語の正確な使用、大文字・小文字の区別（原文の見直しも）
 
